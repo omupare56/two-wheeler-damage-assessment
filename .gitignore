@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+reports/
+raw_dataset/
+dataset/
+.env
